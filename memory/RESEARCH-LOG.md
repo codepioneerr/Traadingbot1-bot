@@ -5,6 +5,85 @@ Format: prepend new entries at the top (most recent first)
 
 ---
 
+## 2026-11-30 — MANDATORY REBALANCE DAY — Day 159 of API Blockage — 🚨 13TH CONSECUTIVE MISSED REBALANCE
+
+### Account Snapshot
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%)
+**Positions:** None (effectively holding cash/SHY) | **Weekly trades:** 0
+**Current holding:** NONE (cash) | **Signal:** IWM | **Action required:** BUY IWM — BLOCKED
+
+### Market Context (WebSearch fallback — all APIs blocked)
+**All APIs remain blocked:** `paper-api.alpaca.markets:443` (403 connect_rejected), `api.telegram.org:443` (403), `api.perplexity.ai:443` (403), `query2.finance.yahoo.com:443` (403), `guce.yahoo.com:443` (403).
+
+**Market data (pre-market, 8:07 AM ET):**
+- **S&P 500 / SPY:** SPY pre-market +0.44% at ~$731.87; last close Nov 27: $728.32 (+1.66% Black Friday session)
+- **QQQ:** Pre-market +0.75% at ~$655.90; last close Nov 27: $650.99 (+2.69% Black Friday session)
+- **IWM:** Pre-market est. +0.5-1%; last close Nov 27: $273.79 (+1.83% Black Friday session, confirmed by Macrotrends/iShares)
+- **GLD:** Pre-market ~$334.95; last close Nov 27: $334.40 (+2.30% Black Friday session, confirmed by Yahoo Finance)
+- **TLT:** Pre-market ~$81.56; 10-year yield 4.93% (from Saxo Nov 30 morning note)
+- **VIX:** 23.81 (Nov 27 close, down from 52-week high of 40.03 on Nov 20, 2026); MARKET REGIME: NEUTRAL/CHOP
+- **S&P 500 futures:** +0.5% / Nasdaq futures +0.8% (Saxo Morning Brew Nov 30)
+- **November month performance:** Nasdaq -4.8% MTD; S&P estimated -2% to -3% MTD (AI selloff dragged November)
+
+**November 2026 recap:** Violent month — AI chip selloff drove VIX to 40.03 on Nov 20 (NVDA CEO ouster rumor). Jensen Huang reinstated as CEO on Nov 23 → S&P +4.73%, Nasdaq +6.51%, NVDA +31%. Then AI selloff resumed Nov 25 (NVDA -4.9%, VIX 30.79). Black Friday partial recovery (+1.66% SPY, +2.69% QQQ).
+
+### Sizing Mode
+**N/A — Dual Momentum ETF Rotation strategy. 100% equity in one asset. No VIX sizing.**
+
+### DUAL MOMENTUM SIGNAL (computed via WebSearch, scripts blocked)
+
+**Step 1 — Absolute filter:**
+SPY 12M return ≈ +8% (confirmed by FinanceCharts +6.85% as of Nov 20, plus Thanksgiving-week surge) → PASS. Do NOT hold SHY.
+
+**Step 2 — Relative ranking (12-month total returns, estimated as of Nov 27, 2026):**
+
+| Asset | Price Nov 28, 2025 | Price Nov 27, 2026 | Est. 12M Return |
+|-------|-------------------|-------------------|-----------------|
+| IWM   | $248.75           | $273.79           | **+10.1%** ← #1 |
+| SPY   | ~$677             | $728.32           | **~+7.5-8%** #2 |
+| QQQ   | $619.25           | $650.99           | **+5.1%** #3    |
+| SHY   | —                 | ~$82.65           | ~+4-5% (safe)   |
+| TLT   | ~$87.1            | ~$81.56           | **~-6.4%** #4   |
+| GLD   | ~$387.88          | $334.40           | **-13.8%** #5   |
+
+Data sources: IWM 2025 price from blog (Nov 28, 2025 Black Friday). SPY 2025 estimated from YTD 2026 (+7.6%) and FinanceCharts 12M return (+6.85%). QQQ 2025 from same blog. GLD 2025 from Digrin monthly average. TLT from implied 12M return of -6.4%.
+
+**🎯 SIGNAL: IWM** (iShares Russell 2000 — US Small Cap)
+- Absolute filter: PASS (SPY 12M > 0%)
+- Ranked #1 among risk assets: IWM (+10.1%) > SPY (+8%) > QQQ (+5.1%) > TLT (-6.4%) > GLD (-13.8%)
+
+**Trade required:**
+- **CLOSE:** Nothing to close (currently in cash)
+- **BUY IWM:** floor($100,000 / ~$274) ≈ 364 shares at market
+- **STOP:** None (Dual Momentum — no stops, hold through drawdowns)
+
+### Trade Ideas
+**SIGNAL TRADE (blocked):** BUY IWM — 364 shares @ ~$274 (pre-market est.)
+Rationale: Small cap leadership on 12M basis (+10.1%), VIX declining from extreme (40→24), post-Thanksgiving recovery. Hold until next rebalance signal (December 31, 2026).
+
+### Risk Factors
+- **🚨 CRITICAL (Day 159): ALL APIs BLOCKED.** 13th consecutive missed rebalance. Cannot execute the signal trade.
+- VIX still elevated (23.81 — above 20 neutral threshold); small caps more volatile in this regime
+- 10-year yield at 4.93% (elevated — headwind for growth, slight small-cap negative)
+- November was an AI selloff month — recovery still uncertain
+- SPY vs IWM lead: razor-thin by our estimates (~2pp); actual signal could differ based on exact prices
+
+### Decision
+**🚨 NO TRADE — REBALANCE DAY + APIs BLOCKED (13th consecutive miss)**
+
+**Signal: IWM — would buy 364 shares at ~$274**
+**Missed trades since June 2, 2026:** Jun 2 (possibly SPY), Jun 30, Jul 28, Aug 25, Sep 29, Oct 27, Nov 3, Nov 10, Nov 17, Nov 24, Nov 25, Nov 26, Nov 30 = 13 missed rebalances
+
+**🚨 URGENT — MUST FIX BEFORE DECEMBER 31, 2026 (next rebalance day):**
+Whitelist in environment network policy:
+- `paper-api.alpaca.markets:443`
+- `data.alpaca.markets:443`
+- `api.telegram.org:443`
+- `api.perplexity.ai:443`
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
 ## 2026-11-27 — Pre-Market Research (Friday, Black Friday — Early Close 1pm ET, Day 158 of API Blockage) ⚠️ REBALANCE IN 1 TRADING DAY — WEEK 30
 
 ### Account Snapshot
