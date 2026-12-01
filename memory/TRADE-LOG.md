@@ -3978,3 +3978,16 @@ Signal script (`dual_momentum_signal.py`) also fails: `yfinance` module not inst
 | — | — | — | — | — | — | — | — |
 
 **Notes:** EOD routine ran 2026-11-30 (Monday, Rebalance Day, Day 160 of API blockage, Week 31). All APIs remain blocked: `paper-api.alpaca.markets:443` (403 connect_rejected via egress proxy), `api.telegram.org:443` (403), `api.perplexity.ai:443` (403). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Nov 30, 2026). Strategy is Dual Momentum ETF Rotation — today WAS the mandatory rebalance day (last trading day of November). **🚨 13TH CONSECUTIVE MISSED REBALANCE.** Had APIs been accessible, the signal would have been **IWM** (est. 12M return +10.1%, leading SPY +8%, QQQ +5.1%, TLT -6.4%, GLD -13.8%; absolute filter PASS). Would-be trade: BUY ~364 shares IWM at ~$274 ($99,736 invested). No trades executed. Market context (WebSearch): November 2026 closed as a volatile month — VIX spiked to 40.03 on Nov 20, then recovered to ~23–25 after Jensen Huang reinstatement. SPY finished November down approximately -2% MTD. **🚨 CRITICAL: Next mandatory rebalance: December 31, 2026 (last trading day of December). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-01 — Morning Snapshot (Tuesday, Day 161 of API Blockage, NOT a rebalance day) — WEEK 31
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — 100% equity in one asset) | **Weekly trades:** 0
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** Combined morning + market-open routine ran 2026-12-01 (Tuesday, Day 161 of API blockage, Week 31). All APIs remain blocked: `paper-api.alpaca.markets:443` (403 connect_rejected), `api.telegram.org:443` (403), `api.perplexity.ai:443` (exit 56). Telegram fallback to DAILY-SUMMARY.md. Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 1, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day. **13 consecutive missed rebalances.** Market context (WebSearch): VIX ~21.96 (down 7.77% from 23.81; range 21.49–24.08); SPY pre-market $735.05 (+0.36%), QQQ $660.84 (+0.41%); Jensen Huang Congressional hearings in focus; November 2026 was QQQ's worst November since 2018, S&P 500 weakest since 2021. Signal estimate for Dec 31 rebalance: **IWM** (est. +9–10% 12M, leads SPY +7–8% and QQQ +4–5%; absolute filter PASS). No trades executed — not a rebalance day. **🚨 CRITICAL: Next mandatory rebalance: December 31, 2026 (21 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
