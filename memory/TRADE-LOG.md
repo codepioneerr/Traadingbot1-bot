@@ -4022,3 +4022,16 @@ Signal script (`dual_momentum_signal.py`) also fails: `yfinance` module not inst
 - Rebalance day? NO — Dec 31 is next rebalance (confirmed via script). No order permitted.
 - API accessible? NO — Alpaca 403 connect_rejected. No order possible.
 - Result: **NO TRADE** (double-confirmed: strategy rule + API blockage)
+
+---
+
+## 2026-12-02 — EOD Snapshot (Wednesday, Day 162 of API Blockage, NOT a rebalance day) — WEEK 31
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — monthly rebalance only) | **Weekly trades:** 0/5
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** EOD routine ran 2026-12-02 (Wednesday, Day 162 of API blockage, Week 31). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403), `api.perplexity.ai:443` (403). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 2, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day. **13 consecutive missed rebalances.** Market context (WebSearch — no Dec 2, 2026 data available; estimates): VIX ~21–22 (trending down from 40.03 Nov 20 spike); SPY ~$735–740 est.; QQQ ~$660–665 est.; IWM showing relative strength. Signal estimate for Dec 31 rebalance: **IWM** (est. +9–11% 12M, leads all — maintained from prior days). No trades executed — not a rebalance day + API blocked. Weekly trades: 0 (Mon–Wed). **🚨 CRITICAL (Day 162 of blockage, 13+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (19 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
