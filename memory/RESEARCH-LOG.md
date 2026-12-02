@@ -5,6 +5,60 @@ Format: prepend new entries at the top (most recent first)
 
 ---
 
+## 2026-12-02 — Pre-Market Research (Wednesday, Day 162 of API Blockage) — NOT A REBALANCE DAY — WEEK 31
+
+### Account Snapshot
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%)
+**Positions:** None | **Weekly trades:** 0
+**APIs blocked:** `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected), `api.telegram.org:443` (403), `api.perplexity.ai:443` (no output). WebSearch fallback used.
+
+### Market Context (WebSearch — Dec 2, 2026)
+- **VIX:** ~21–22 (est. from Dec 1 close of 21.96; range was 21.49–24.08 Dec 1; trending down from Nov 20 spike of 40.03 after Jensen Huang reinstatement)
+- **SPY:** ~$735–740 (Dec 1 premarket: $735.05; December seasonality historically bullish)
+- **QQQ:** ~$660–665 (Dec 1 premarket: $660.84; first negative November since 2018)
+- **IWM:** ~$273–275 (est. from Dec 1 data; small-caps showing relative strength vs QQQ/SPY through November)
+- **FOMC:** Dec 8–9 meeting upcoming; Fed held at 3.75–4.00% at Oct 27–28 meeting (Kevin Warsh chair); market pricing in rate hike at Dec meeting given persistent inflation
+- **Upcoming catalysts:** FOMC meeting Dec 8–9 (rate decision); Jensen Huang congressional hearings ongoing (AI/chip policy); December employment data; end-of-year positioning flows
+- **Sector context:** AI/tech tentative recovery continuing; small-caps (IWM) outperforming on 12M basis; bonds (TLT) under pressure from rate hike expectations
+
+### Sizing Mode
+**N/A — Dual Momentum ETF Rotation strategy. No VIX-based sizing. 100% equity in one asset at all times.**
+(For reference: VIX ~21–22 would be MODERATE under old active-trading rules — not applicable here.)
+
+### Dual Momentum Signal Estimate (for Dec 31 rebalance planning)
+Approximate 12-month returns as of Dec 2, 2026:
+- **IWM:** +~9–11% (est. — led on Nov 30 at +10.1%; small-cap outperformance vs QQQ widening)
+- **SPY:** +~7–9% (est.)
+- **QQQ:** +~4–6% (first negative November since 2018 — 12M lead vs SPY/IWM narrowed)
+- **TLT:** ~-7% to -8% (est. negative — rate hike risk)
+- **GLD:** ~-12% to -14% (est. negative)
+- **Absolute filter:** SPY 12M > 0% → **PASS** (proceed to relative ranking)
+- **Signal estimate:** **IWM** (leads all — maintained from Nov 30 and Dec 1 estimates)
+- Next rebalance: **December 31, 2026** (last trading day of December = 20 trading days away)
+
+### Trade Ideas
+**NONE** — Dual Momentum prohibits intra-month discretionary trading. Only permitted action: monthly rebalance on **December 31, 2026** (20 trading days).
+
+### Risk Factors
+- **🚨 CRITICAL (Day 162):** All APIs remain blocked. 13+ consecutive missed rebalances. Dec 31 rebalance at risk.
+- Today is NOT a rebalance day.
+- **Dec 31 deadline:** 20 trading days to fix network policy before next mandatory rebalance.
+- **FOMC risk:** Rate hike Dec 8–9 could spike VIX and pressure all risk assets temporarily; IWM particularly sensitive to rate expectations (small-caps carry more floating-rate debt).
+- **IWM signal concentration:** Signal unchanged from Nov 30 estimate — conviction grows with each day of small-cap outperformance, but a December tech/AI rally could close the gap before Dec 31.
+
+### Decision
+**NO TRADE — NOT A REBALANCE DAY + APIs BLOCKED**
+
+**🚨 URGENT ACTION REQUIRED before Dec 31 (20 trading days):** Whitelist hosts in environment network policy:
+- `paper-api.alpaca.markets:443`
+- `data.alpaca.markets:443`
+- `api.telegram.org:443`
+- `api.perplexity.ai:443`
+
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
 ## 2026-12-01 — Pre-Market Research (Tuesday, Day 161 of API Blockage) — NOT A REBALANCE DAY — WEEK 31
 
 ### Account Snapshot
