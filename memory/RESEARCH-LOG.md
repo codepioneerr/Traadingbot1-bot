@@ -7489,3 +7489,51 @@ Fix: https://code.claude.com/docs/en/claude-code-on-the-web
 - `api.perplexity.ai:443`
 
 Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-03 — Pre-Market Research (Thursday, Day 163 of API Blockage, NOT a rebalance day) — WEEK 32
+
+**Strategy:** Dual Momentum ETF Rotation (SPY / QQQ / IWM / TLT / GLD / SHY only)
+**Rebalance day?** NO — confirmed via `python3 scripts/is_rebalance_day.py`. Next rebalance: **December 31, 2026** (19 trading days)
+
+**Account snapshot:** $100,000.00 cash (last known) | Alpaca API BLOCKED (Day 163 — `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected via egress proxy) | No positions | No trades since inception
+
+**API connectivity:**
+- Alpaca REST: BLOCKED (exit 56, 403 connect_rejected)
+- Perplexity: BLOCKED (no output — fallback to WebSearch)
+- Telegram: BLOCKED (403 — fallback to DAILY-SUMMARY.md)
+
+**Market context (WebSearch — Dec 3, 2026 morning):**
+- **VIX:** ~18.38 (Dec 2 close, down 4.6% from 19.26 prior day — trending lower from 40.03 Nov 20 spike) → **MODERATE range**
+- **S&P 500:** 7,401.26 (Dec 2 close, down 0.04%) | SPY est. ~$740
+- **Nasdaq:** 24,689.01 (Dec 2 close, down 0.5%) | QQQ est. ~$660
+- **Dow:** ~51,257 (Dec 2 close, up 0.6%)
+- **Dec 3 futures (pre-market):** Dow -1.2%, S&P 500 -1.2% — LOWER open expected
+- **Key catalyst today:** Jensen Huang (Nvidia CEO) Senate Banking Committee testimony + DOJ subpoena news → AI/tech sector under pressure; Nvidia -2.2% pre-market; AI encryption security fears
+- **Fed:** Rate hike (25bps) expected next week at Dec 8–9 FOMC meeting (Fed rate at 3.75–4.00% under Warsh)
+- **Other news:** Reports of Warren Buffett death (unconfirmed — treat as market volatility risk if true)
+
+**Signal estimate for Dec 31 rebalance (maintained from prior days):**
+| Asset | 12M Return Est. | Rank |
+|-------|----------------|------|
+| IWM   | +9–11%         | #1   |
+| SPY   | +7–8%          | #2   |
+| QQQ   | +4–6%          | #3 (weakened by Nov–Dec tech drag) |
+| TLT   | negative       | #4   |
+| GLD   | neutral-slight | #5   |
+| SHY   | ~5% (cash)     | #6   |
+Absolute filter: SPY 12M return positive → PASS → rank applies
+**Est. signal: IWM** (maintained; IWM relative strength intact vs. QQQ on tech weakness)
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in one asset, monthly rebalance only. No VIX sizing applies.
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders.
+
+**Risk factors:**
+1. Jensen Huang/DOJ testimony could accelerate tech selloff → QQQ 12M return may fall further
+2. Fed rate hike Dec 8–9 → potential TLT sell-off (bearish bonds) → IWM signal reinforced
+3. Dec 31 rebalance remains CRITICAL — API access MUST be restored before then
+
+**🚨 CRITICAL (Day 163 of blockage, 14 consecutive missed rebalances):** MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
