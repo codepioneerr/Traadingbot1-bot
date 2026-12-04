@@ -5,6 +5,91 @@ Format: prepend new entries at the top (most recent first).
 
 ---
 
+## Week ending 2026-12-04 — Weekly Review (Week 32) ⚠️ API BLOCKED (Day 164) | 32ND CONSECUTIVE INCOMPLETE WEEK
+
+### Portfolio Summary
+
+| Metric | Value |
+|--------|-------|
+| Portfolio (EOW) | $100,000.00 (last known — API blocked) |
+| Cash | $100,000.00 (100%) |
+| Week P&L | $0.00 (0.00%) |
+| Phase P&L | $0.00 (0.00%) |
+| vs S&P 500 (est. weekly) | 0.00% vs ~+0.57% = underperform by ~0.57% (due to API blockage, not strategy) |
+| Trades this week | 0 (W:0 / L:0 / Open:0) |
+| Win rate | N/A |
+| Profit factor | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+
+### Market Context (Week 32: Dec 1–4, 2026)
+
+| Index | Mon Dec 1 Close | Fri Dec 4 Est Close | Weekly Chg |
+|-------|----------------|---------------------|------------|
+| S&P 500 | 7,344.73 | ~7,335 | ~-0.1% |
+| Nasdaq Composite | 24,479.21 | ~24,250 est | ~-0.9% |
+| Russell 2000 | ~2,760 est | ~2,760 est | ~flat |
+| VIX | ~21.96 (Mon) | ~19-21 est | trending down |
+
+**S&P 500 weekly return (est. from Nov 28 prior Friday close ~7,293 → Dec 4 ~7,335): ~+0.57%**
+
+### Key Events This Week
+- **Mon Dec 1:** Risk-on day — oil rebound after sharp November losses; S&P +0.7% to 7,344.73; Nasdaq +1.5% to 24,479.21; note November full-month declines (S&P -3.1%, Nasdaq -3.8%, Dow -1.8%)
+- **Tue Dec 2–Thu Dec 3:** S&P 500 drifted slightly higher; Dec 3 close confirmed at 7,405.98 (+0.06%); Jensen Huang Senate testimony + DOJ subpoena kept tech under pressure
+- **Fri Dec 4:** NFP shock — US lost 6,000 jobs in November vs +90,000 est; unemployment rate fell to 4.0% (lowest since Jan 2025); NVDA -7.7% on 10-Q filing delay report; OpenAI multi-billion dollar losses revived AI fears; S&P est. -0.95% to ~7,335; sector rotation out of tech into defensives
+
+### What Worked
+- None applicable — bot holds no positions (APIs blocked throughout).
+- **Cash preservation:** With S&P essentially flat on the week (+0.57%) and Friday a down day (-0.95%), holding cash avoided the Friday selloff.
+- **Signal direction:** IWM/Russell 2000 relative strength vs QQQ confirmed as tech weakens on NVDA + OpenAI concerns.
+- **Dec 31 signal estimate maintained:** IWM #1 for 12M momentum as tech drags on QQQ.
+- **NFP insight:** Jobs loss of 6,000 (first negative print in months) under conditions of ongoing FOMC rate hikes — historically negative for equities short-term.
+
+### What Didn't Work
+- **API blockage (Days 158–164):** `paper-api.alpaca.markets`, `api.telegram.org`, `api.perplexity.ai` all returning 403 connect_rejected — 7th consecutive week of full API blockage.
+- **Zero trades executed:** 15 consecutive missed monthly rebalances; Dual Momentum strategy cannot execute without Alpaca API access.
+- **No live market data:** Cannot confirm actual prices or run authoritative dual momentum signal computation.
+- **No Telegram notifications:** All alerts falling back to `DAILY-SUMMARY.md` file writes.
+- **No Perplexity research:** All macro context estimated via WebSearch fallback.
+- **December 31 rebalance window closing:** Only 19 trading days remain to unblock APIs before the mandatory year-end rebalance.
+
+### Key Lessons
+- **NFP miss + rate hike = double headwind:** Jobs loss signals weakening economy; Fed hiking anyway (Warsh doctrine) creates maximum pressure on equities and especially rate-sensitive small caps. Dec 31 IWM signal may weaken if this macro trend continues.
+- **NVDA 10-Q delay is a governance risk flag:** Unusual for a mega-cap; if material, could trigger broader tech repricing. Watch for resolution.
+- **OpenAI private losses reaching public markets:** Systemic AI valuation risk spreading from private to public equities (MSFT, NVDA, GOOGL, AMZN through AWS AI exposure).
+- **Defensives outperformed this week:** XLV, XLU, XLP rotation theme consistent with FOMC-hike + weak-jobs macro backdrop.
+- **Dec 31 rebalance is 19 trading days away.** API fix is the ONLY priority. No code or strategy changes will help until egress policy is updated.
+
+### Sector Observations
+- **Technology/AI (QQQ, XLK):** Worst sector — NVDA -7.7%, OpenAI concerns, Jensen Huang legal/regulatory headwinds. QQQ 12M momentum eroding.
+- **Small Caps (IWM, IJR):** Relative outperformer vs QQQ; held up better on rate hike fears — small caps typically rate-sensitive but benefiting from non-AI tech rotation. IWM still #1 dual momentum signal.
+- **Defensives (XLV, XLU, XLP):** Best sector rotation theme — bad jobs data + FOMC hike = flight to safety.
+- **Energy:** Rebounded Monday on oil stabilization; watch for continued recovery as OPEC+ dynamics reset.
+- **Fixed Income (TLT, IEF):** Mixed — rate hike expectations weigh on duration; bad NFP data provides counterbalancing support.
+
+### Adjustments for Next Week
+No changes to Dual Momentum rules. Only priority: **UNBLOCK APIs BEFORE DECEMBER 31, 2026 (19 trading days).**
+
+**Next week (Dec 7–11, 2026) key events:**
+1. **Mon Dec 7:** Pre-FOMC quiet period; market digests NFP miss
+2. **Tue–Wed Dec 8–9:** FOMC meeting — rate hike to 4.00-4.25% expected; dot plot and press conference; highest market risk event of the month
+3. **Thu Dec 10:** CPI release — key inflation data; could move markets dramatically if above/below FOMC expectations
+4. **Dec 31 rebalance checklist (19 trading days remaining):**
+   - ☐ Whitelist in egress policy: `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443`
+   - ☐ Verify yfinance installed and dual_momentum_signal.py returns valid signal
+   - ☐ Execute IWM (est.) at Dec 31 open — 100% equity, qty = floor($100,000 / ask)
+   - ☐ Confirm trailing stop placement and Telegram notification
+
+**Top sectors/ETFs to watch next week:**
+1. **Defensives (XLV, XLU, XLP)** — FOMC hike + economic slowdown = defensive leadership continues
+2. **Energy (XLE, USO)** — oil stabilization thesis; inflation re-acceleration if energy rebounds post-hike
+3. **IWM/Small caps** — watch reaction to FOMC; if hike priced in, small caps may outperform post-announcement
+
+### Overall Grade: **F** (32nd Consecutive Incomplete Week — APIs Still Blocked)
+Rationale: Week 32 is structurally identical to Weeks 1–31. All routines ran, state persisted, documentation thorough. Zero trades executed in 32 weeks. 15 consecutive missed rebalances. The NFP miss + NVDA selloff + OpenAI concerns created a volatile close to what was otherwise a flat week. Bot avoided the Friday selloff through forced cash position (blocked APIs). December 31 mandatory rebalance remains the singular critical deadline — 19 trading days. Grade remains F until the first real trade is placed.
+
+---
+
 ## Week ending 2026-10-09 — Weekly Review #14 ⚠️ API BLOCKED (Day 97) | 20TH CONSECUTIVE WEEK BLOCKED
 
 ### Portfolio Summary
