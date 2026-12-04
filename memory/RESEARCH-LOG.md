@@ -7537,3 +7537,47 @@ Absolute filter: SPY 12M return positive → PASS → rank applies
 
 **🚨 CRITICAL (Day 163 of blockage, 14 consecutive missed rebalances):** MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
 Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-04 — Pre-Market Research (Friday, Day 164 of API Blockage, NOT a rebalance day) — WEEK 32
+
+**Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (164 days). Portfolio unchanged at $100,000 since inception.
+
+**Market context (WebSearch fallback — Perplexity BLOCKED):**
+- **S&P 500 (Dec 3 close):** 7,405.98 (+0.06%) | Dow -0.20% | Nasdaq 24,773.02 (+0.34%) | Russell 2000 2,778.70 (-0.09%)
+- **Dec 4 pre-market futures:** S&P 500 -0.98%, Nasdaq 100 -2.07% (500 pts), Russell 2000 -0.58%
+- **Catalyst (bearish):** OpenAI $14B+ projected loss concerns deepening; AI/semiconductor sector selling pressure accelerating; November jobs report due today
+- **Catalyst (bullish):** Small-cap IWM continuing relative strength vs. tech on AI/semi selloff; value/industrials benefiting from rate hike cycle
+- **VIX:** Est. ~17-19 (trending down from 35.9 on Nov 20 spike → ~18.38 Dec 2 close; undated page showed 19.30); likely remains MODERATE range; December spike possible if jobs data disappoints
+- **FOMC:** 25bps rate hike expected Dec 8–9 (would bring Fed funds to 4.00–4.25% under Warsh). Already at 3.75–4.00% from September 2026 hike.
+- **WTI/Brent:** No fresh quote (Perplexity blocked) — est. stable/flat from prior context
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in single asset, monthly rebalance only. No VIX-based sizing.
+
+**Signal estimate for Dec 31 rebalance (maintained):**
+| Asset | 12M Return Est. | Rank |
+|-------|----------------|------|
+| IWM   | +9–11%         | #1   |
+| SPY   | +7–8%          | #2   |
+| QQQ   | +4–6%          | #3 (weakened by Nov–Dec tech drag) |
+| TLT   | negative       | #4   |
+| GLD   | neutral-slight | #5   |
+| SHY   | ~5% (cash)     | #6   |
+Absolute filter: SPY 12M return positive → PASS → rank applies
+**Est. signal: IWM** (maintained; IWM relative strength intact as tech weakens; futures today: IWM -0.58% vs QQQ -2.07%)
+
+**Trade ideas (for Dec 31 rebalance only — no intraday opportunities):**
+1. **IWM** — est. #1 momentum; entry at Dec 31 open (qty = floor($100,000 / ask)); 100% equity; no stop (strategy rule)
+2. No alternatives — Dual Momentum is single-asset 100% allocation
+
+**Risk factors:**
+1. November jobs report today — weak data could spike VIX and pressure all equities including IWM
+2. FOMC rate hike Dec 8–9 — historically negative short-term for small-cap (rate-sensitive); may lower IWM 12M rank by Dec 31
+3. OpenAI/AI sector contagion spreading to broader market (S&P 500 futures -0.98% today)
+4. 164 days of API blockage — CRITICAL: Dec 31 rebalance still unreachable without policy fix
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders. No exceptions.
+
+**🚨 CRITICAL (Day 164 of blockage, 14+ consecutive missed rebalances):** MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31, 2026 (18 trading days).
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
