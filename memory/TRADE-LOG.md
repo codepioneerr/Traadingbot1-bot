@@ -4103,3 +4103,23 @@ Market context (WebSearch — Dec 4, 2026): S&P 500 (Dec 3 close) 7,405.98 (+0.0
 | — | — | — | — | — | — | — | — |
 
 **Notes:** EOD routine ran 2026-12-04 (Friday, Day 164 of API blockage, Week 32). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403, fallback to DAILY-SUMMARY.md), `api.perplexity.ai:443` (blocked, fallback to WebSearch). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 4, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day. **15 consecutive missed rebalances.** Market context (WebSearch — Dec 4, 2026): November NFP report shocked markets (US lost 6,000 jobs vs +90,000 est; unemployment 4.0%); S&P 500 est. close ~7,335 (down ~-0.95% on day); Nasdaq also fell ~1-2%; NVDA -7.7% on 10-Q filing delay; OpenAI multi-billion dollar loss report revived AI fears; sector rotation out of tech into defensives. FOMC Dec 8-9 rate hike expected (to 4.00-4.25% under Warsh). Signal estimate for Dec 31 rebalance: **IWM** (small caps held up better vs tech; Russell 2000 relative strength maintained). **🚨 CRITICAL (Day 164 of blockage, 15 consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (19 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-07 — Morning Snapshot (Monday, Day 167 of API Blockage, NOT a rebalance day) — WEEK 33
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — monthly rebalance only) | **Weekly trades:** 0/5
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** Combined morning + market-open routine ran 2026-12-07 (Monday, Day 167 of API blockage, Week 33). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403, fallback to DAILY-SUMMARY.md), `api.perplexity.ai:443` (blocked, fallback to WebSearch). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 7, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day (confirmed via `python3 scripts/is_rebalance_day.py`). Next rebalance: December 31, 2026 (17 trading days). Market context (WebSearch): VIX ~18.46 (Dec 4 close); S&P 500 ~7,335–7,406 range; IWM maintaining 2026 YTD outperformance vs SPY (+19% vs +7.4% as of June); FOMC rate decision Dec 8–9 (hike expected to 4.00–4.25%); AI/tech sector under pressure (OpenAI losses, NVDA filing delay); Brent crude ~$91.45. Signal estimate for Dec 31 rebalance: **IWM** (est. +9–11% 12M, still leads all; maintained). No trades executed — not a rebalance day + API blocked.
+
+**Rule check (market-open):**
+- Rebalance day? NO — Dec 31 is next rebalance (confirmed via script). No order permitted.
+- API accessible? NO — Alpaca 403 connect_rejected. No order possible.
+- Result: **NO TRADE** (double-confirmed: strategy rule + API blockage)
+
+**🚨 CRITICAL (Day 167 of blockage, 15+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (17 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
