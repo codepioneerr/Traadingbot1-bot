@@ -4156,3 +4156,16 @@ Market context (WebSearch — Dec 4, 2026): S&P 500 (Dec 3 close) 7,405.98 (+0.0
 - Result: **NO TRADE** (double-confirmed: strategy rule + API blockage)
 
 **🚨 CRITICAL (Day 168 of blockage, 15+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (16 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-08 — EOD Snapshot (Tuesday, Day 168 of API Blockage, Week 33)
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — monthly rebalance only) | **Weekly trades:** 0/5
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** EOD routine ran 2026-12-08 (Tuesday, Day 168 of API blockage, Week 33). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403, fallback to DAILY-SUMMARY.md), `api.perplexity.ai:443` (blocked, fallback to WebSearch). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 8, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day. 16 trading days until next rebalance (December 31, 2026). Market context: FOMC 2-day meeting in progress (Day 1 of 2 — rate decision expected Dec 9; 25bps hike to 4.00–4.25% anticipated under Warsh); S&P 500 estimated ~7,335–7,406; market cautious ahead of Fed announcement; tech/AI sector under continued pressure. Signal estimate for Dec 31 rebalance: **IWM** (maintained; small caps relative strength intact vs tech drag). **🚨 CRITICAL (Day 168 of blockage, 15+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (16 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
