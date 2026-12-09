@@ -5,6 +5,29 @@ Format: append only — never edit past entries.
 
 ---
 
+## 2026-12-09 — Morning Snapshot (Wednesday, Day 169 of API Blockage, NOT a rebalance day) — WEEK 33
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — monthly rebalance only) | **Weekly trades:** 0/5
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** Combined morning + market-open routine ran 2026-12-09 (Wednesday, Day 169 of API blockage, Week 33). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403, fallback to DAILY-SUMMARY.md), `api.perplexity.ai:443` (blocked/no output, fallback to WebSearch). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 9, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day (confirmed via `python3 scripts/is_rebalance_day.py`). Next rebalance: December 31, 2026 (15 trading days).
+
+Market context (WebSearch — Dec 9, 2026): VIX ~18.0–18.46 (Dec 3 close, MODERATE range 15–25; down from 35.9 Nov 20 spike); S&P 500 last confirmed ~7,335–7,406 (Dec 4); FOMC rate decision TODAY (Dec 9, Day 2 of 2-day meeting) — outcome unknown pre-market; prior Oct meeting held with 2 hawkish dissents favoring hike; Warsh Fed in wait-and-see mode. IWM 2026 YTD +13.09% (Dec 4 iShares NAV $276.04) vs SPY +7.6% and QQQ +6.9% (Dec 7 Trefis). IWM maintains clear #1 12M momentum rank. Signal estimate for Dec 31 rebalance: **IWM** (maintained; +13% confirmed vs peers).
+
+**Rule check (market-open):**
+- Rebalance day? NO — Dec 31 is next rebalance (confirmed via script). No order permitted.
+- API accessible? NO — Alpaca 403 connect_rejected. No order possible.
+- Result: **NO TRADE** (double-confirmed: strategy rule + API blockage)
+
+**🚨 CRITICAL (Day 169 of blockage, 15+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (15 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+
+---
+
 ## 2026-11-19 — EOD Snapshot (Thursday, Day 150 of API Blockage) ⚠️ ANTHROPIC IPO DAY + NVDA BEAT AFTERMATH — WEEK 28
 
 **Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** $0.00 (0.00%)

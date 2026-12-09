@@ -5,6 +5,62 @@ Format: prepend new entries at the top (most recent first)
 
 ---
 
+## 2026-12-09 — Pre-Market Research (Wednesday, Day 169 of API Blockage, NOT a rebalance day) — WEEK 33
+
+**Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (169 days). Portfolio unchanged at $100,000 since inception.
+
+**APIs tested:**
+- Alpaca: BLOCKED (curl exit 56, 403 connect_rejected via egress proxy)
+- Perplexity: BLOCKED (no output, fallback to WebSearch)
+- Telegram: BLOCKED (403, fallback to DAILY-SUMMARY.md)
+
+**Market context (WebSearch fallback — Perplexity BLOCKED):**
+- **VIX (last confirmed Dec 3 close):** ~18.0–18.46 (down from 35.9 Nov 20 spike; Dec 2 close ~18 per 247wallst) → **MODERATE range (15–25)**
+- **S&P 500:** Last confirmed reading Dec 4: ~7,335–7,406 (Nov 25 Morningstar: closed 7,182.78 -0.25%). No Dec 9 specific premarket data available.
+- **IWM:** Dec 4 iShares snapshot: NAV $276.04, YTD +13.09% total return. IWM continues to outperform SPY and QQQ in 2026.
+- **QQQ:** Dec 7 Trefis data: YTD ~+6.9%
+- **SPY:** Dec 7 Trefis data: YTD ~+7.6% (SPY slightly ahead of QQQ but far behind IWM)
+- **FOMC:** December 8–9 meeting — rate decision TODAY (Dec 9). October 2026 meeting held rates with 2 hawkish dissents favoring hike. Fed in wait-and-see mode under Chair Warsh. Expected outcome: hold or 25bps hike to 4.00–4.25%. December 2026 decision not yet confirmed in search results.
+- **Sectors (WebSearch context from Dec 2–8):** Small caps (IWM) continue to lead vs mega-cap tech. AI/tech sector under pressure (OpenAI losses, NVDA filing delay). Energy soft (Brent ~$91, declining). Defensive rotation ongoing since Nov 20 VIX spike.
+- **Economic calendar:** FOMC rate decision today (primary catalyst). No other major data confirmed.
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in single asset, monthly rebalance only. No VIX-based sizing.
+
+**Rebalance status (confirmed via `python3 scripts/is_rebalance_day.py`):**
+- Today: NOT a rebalance day
+- Next rebalance: December 31, 2026 (15 trading days)
+
+**Signal estimate for Dec 31 rebalance (maintained):**
+| Asset | 12M Return Est.          | Rank |
+|-------|--------------------------|------|
+| IWM   | +13%+ (YTD confirmed)    | #1   |
+| SPY   | +7–8%                    | #2   |
+| QQQ   | +6–7%                    | #3   |
+| TLT   | negative (rate hikes)    | #4   |
+| GLD   | neutral-slight positive  | #5   |
+| SHY   | ~5% (cash)               | #6   |
+
+Absolute filter: SPY 12M return positive → PASS → rank applies.
+**Est. signal: IWM** (maintained; IWM YTD +13.09% confirmed vs SPY +7.6%, QQQ +6.9%; small caps outperforming as tech weakens)
+
+**Trade ideas (Dec 31 rebalance only — no intraday opportunities):**
+1. **IWM** — est. #1 momentum; entry at Dec 31 open (qty = floor($100,000 / ask)); 100% equity; NO stop (strategy rule — holds through drawdowns, only exit is monthly rebalance signal)
+2. No alternatives — Dual Momentum is single-asset 100% allocation
+
+**Risk factors:**
+1. FOMC rate decision today — surprise hike (>25bps) or hawkish tone could pressure IWM (rate-sensitive small caps) and potentially shift Dec 31 signal
+2. AI/tech sector contagion spreading to broader market; OpenAI losses + NVDA filing delay ongoing
+3. November jobs miss (-6,000 jobs vs +90K est.) — recessionary fears may suppress risk-on assets into year-end
+4. API blockage now Day 169 — CRITICAL: Dec 31 rebalance still unreachable without policy fix
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders. No exceptions.
+
+**🚨 CRITICAL (Day 169 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (15 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+
+---
+
 ## 2026-12-08 — Pre-Market Research (Tuesday, Day 168 of API Blockage, NOT a rebalance day) — WEEK 33
 
 **Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (168 days). Portfolio unchanged at $100,000 since inception.
