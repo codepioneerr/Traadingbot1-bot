@@ -5,6 +5,61 @@ Format: prepend new entries at the top (most recent first)
 
 ---
 
+## 2026-12-10 — Pre-Market Research (Thursday, Day 170 of API Blockage, NOT a rebalance day) — WEEK 33
+
+**Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (170 days). Portfolio unchanged at $100,000 since inception.
+
+**APIs tested:**
+- Alpaca: BLOCKED (curl exit 56, 403 connect_rejected via egress proxy)
+- Perplexity: BLOCKED (403, fallback to WebSearch)
+- Telegram: BLOCKED (403, fallback to DAILY-SUMMARY.md)
+
+**Market context (WebSearch fallback — Perplexity BLOCKED):**
+- **VIX (Dec 7 close):** 23.26 (+7.34% on day) → **MODERATE range (15–25)**; Google Finance live ~15.44 (possible Dec 9–10 relief rally post-FOMC); prior Dec 2 close was ~18.0; Nov 20 peak was 35.9 (crisis level)
+- **S&P 500 (Dec 7 close):** 7,222.54 (-1.02%); Nasdaq 23,826.04 (-1.49%); Russell 2000 2,725.26 (-1.72%); Dow 50,420.61 (-0.67%)
+- **Key catalysts today (Dec 10):** CPI November report at 8:30 AM ET (Continuum Economics forecasts: flat headline, +0.3% core CPI); weekly jobless claims also due; FOMC met Dec 9 (rate decision released — 25bps hike to 4.00–4.25% anticipated under Warsh; next meeting Jan 27, 2027)
+- **Ongoing pressure:** AI sector selloff deepening (OpenAI losses, NVDA filing delay); European and US equities both lower on AI worries; Nasdaq -1.49% Dec 7; broad risk-off environment
+- **Oil:** Edged higher Dec 7 on supply concerns; Brent est. ~$91 range
+- **Gold:** Fell 6.4% in November (3rd consecutive monthly decline); pulling back from two-week highs pre-FOMC
+- **Small caps (IWM):** Dec 7 close ~2,725.26 (Russell 2000); IWM 12M return estimated +33.1% as of Aug 2026 — still dominant even after recent market weakness; small caps relative strength maintained vs tech-heavy QQQ
+
+**Rebalance status (confirmed via `python3 scripts/is_rebalance_day.py`):**
+- Today: NOT a rebalance day
+- Next rebalance: December 31, 2026 (14 trading days)
+
+**Signal estimate for Dec 31 rebalance (maintained):**
+| Asset | 12M Return Est. | Rank |
+|-------|----------------|------|
+| IWM   | +25–33% (est., down from +33.1% Aug peak but still far ahead) | #1 |
+| SPY   | +7.3% (Trefis, Dec 7)  | #2 |
+| QQQ   | +5.1% (Trefis, Dec 7)  | #3 |
+| SHY   | ~5% (cash-equivalent) | #4 |
+| GLD   | +2–5% (est., after -6.4% Nov decline) | #5 |
+| TLT   | negative (rate hike environment) | #6 |
+Absolute filter: SPY 12M return +7.3% → POSITIVE → PASS → rank applies
+**Est. signal: IWM** (maintained; massive 12M lead vs all peers; small-cap relative strength intact; would need IWM to fall ~20%+ from current levels to lose #1 rank by Dec 31)
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in single asset, monthly rebalance only. No VIX-based sizing.
+
+**Risk factors today:**
+1. **CPI print (8:30 AM ET TODAY)** — hot print (+0.4%+ core) could spike VIX and pressure risk assets; cold print could rally. Largest single catalyst of the day.
+2. FOMC Dec 9 rate hike aftermath — if hike confirmed at 4.00–4.25%, rising rate environment pressures IWM (rate-sensitive small caps)
+3. AI sector contagion spreading — Nasdaq dragging broader market; could widen to small-cap universe
+4. VIX Dec 7 spike to 23.26 — approaching upper MODERATE range; sustained move above 25 would shift to DEFENSIVE context
+5. Gold three-month decline — TLT likely also declining; risk-off rotation possibly insufficient to lift SHY above IWM 12M return
+6. API blockage Day 170 — CRITICAL: Dec 31 rebalance 14 trading days away; MUST whitelist all 4 hosts before then
+
+**Trade ideas (for Dec 31 rebalance only — no intraday opportunities):**
+1. **IWM** — est. #1 momentum by wide margin; entry at Dec 31 open (qty = floor($100,000 / ask)); 100% equity; no stop (strategy rule)
+2. No alternatives — Dual Momentum is single-asset 100% allocation
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders. No exceptions.
+
+**🚨 CRITICAL (Day 170 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (14 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
 ## 2026-12-09 — Pre-Market Research (Wednesday, Day 169 of API Blockage, NOT a rebalance day) — WEEK 33
 
 **Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (169 days). Portfolio unchanged at $100,000 since inception.

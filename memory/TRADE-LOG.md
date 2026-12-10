@@ -4205,3 +4205,23 @@ Market context (WebSearch — Dec 4, 2026): S&P 500 (Dec 3 close) 7,405.98 (+0.0
 | — | — | — | — | — | — | — | — |
 
 **Notes:** EOD routine ran 2026-12-09 (Wednesday, Day 169 of API blockage, Week 33). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403, fallback to DAILY-SUMMARY.md), `api.perplexity.ai:443` (blocked, fallback to WebSearch). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 9, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day. 15 trading days until next rebalance (December 31, 2026). Market context (WebSearch): VIX ~13.39 (Dec 2 close — LOW territory, improved significantly from 18.46 in early Dec); IWM ~277 (Dec 2 close, below downtrend resistance ~280); S&P 500 up ~8.1% YTD as of Dec 2; FOMC rates held at 3.75–4% (Oct 28 decision, December 2026 meeting status unclear — may be cancelled/rescheduled per Oct 28 "scaled back future meeting schedule" note). Signal estimate for Dec 31 rebalance: **IWM** (maintained; small caps relative strength intact, VIX decline supports risk-on positioning). No trades executed — not a rebalance day + API blocked. Best/worst position: N/A (no open positions). **🚨 CRITICAL (Day 169 of blockage, 15+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (15 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-10 — Morning Snapshot (Thursday, Day 170 of API Blockage, NOT a rebalance day) — WEEK 33
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — monthly rebalance only) | **Weekly trades:** 0/5
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** Combined morning + market-open routine ran 2026-12-10 (Thursday, Day 170 of API blockage, Week 33). All APIs remain blocked: `paper-api.alpaca.markets:443` (exit 56, 403 connect_rejected via egress proxy), `api.telegram.org:443` (403, fallback to DAILY-SUMMARY.md), `api.perplexity.ai:443` (blocked, fallback to WebSearch). Portfolio: $100,000 cash, no positions, no trades since inception (blockage spanning Jun 22–Dec 10, 2026). Strategy is Dual Momentum ETF Rotation — today is NOT a rebalance day (confirmed via `python3 scripts/is_rebalance_day.py`). Next rebalance: December 31, 2026 (14 trading days). Market context (WebSearch): VIX ~23.26 (Dec 7 close, MODERATE range 15–25; Google Finance live ~15.44 may reflect Dec 9–10 post-FOMC relief); S&P 500 ~7,222 (Dec 7 close); **CPI November report due today at 8:30 AM ET** (flat headline, +0.3% core forecast); FOMC met Dec 9 (25bps hike to 4.00–4.25% expected; next meeting Jan 27, 2027); AI sector selloff deepening (OpenAI losses, NVDA filing delay); IWM 12M return estimate +25–33%, still dominant vs SPY +7.3%, QQQ +5.1%. Signal estimate for Dec 31 rebalance: **IWM** (maintained; massive 12M return lead vs all peers; small caps outperforming even after recent market weakness). No trades executed — not a rebalance day + API blocked.
+
+**Rule check (market-open):**
+- Rebalance day? NO — Dec 31 is next rebalance (confirmed via script). No order permitted.
+- API accessible? NO — Alpaca 403 connect_rejected. No order possible.
+- Result: **NO TRADE** (double-confirmed: strategy rule + API blockage)
+
+**🚨 CRITICAL (Day 170 of blockage, 15+ consecutive missed rebalances): Next mandatory rebalance December 31, 2026 (14 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
