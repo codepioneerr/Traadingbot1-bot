@@ -2471,3 +2471,82 @@ No changes to Dual Momentum rules. Only priority: **UNBLOCK APIs BEFORE Nov 30 M
 Rationale: Week 30 is structurally identical to Weeks 1–29. All routines ran, state persisted, documentation thorough. Zero trades executed in 30 weeks. 12 consecutive missed rebalances. The mandatory Nov 30 rebalance is now 0 trading days away — the final deadline. Thanksgiving week was one of the most significant of the year (NVDA +31% Monday, S&P +4.73%) — maximum opportunity cost week. Bot missed all of it. Grade remains F until the first real trade is placed.
 
 - Rebalance date noted: Nov 30 (Monday, last trading day of November) — 0 trading days remaining
+
+---
+
+## Week 33 — Weekly Review (Dec 7–11, 2026)
+
+### Week Stats
+| Metric | Value |
+|--------|-------|
+| Bot week return | 0.00% ($0.00) |
+| S&P 500 week return | ~−3.4% (7,297→7,046 through Dec 10; Dec 11 partial) |
+| Bot vs S&P delta | **+3.4% (outperformed — cash preserved during down week)** |
+| Phase return | 0.00% ($100,000 → $100,000) |
+| Trades Mon–Fri | 0 (API blocked + not a rebalance day) |
+| Win / Loss / Open | 0 / 0 / 0 |
+| Win rate | N/A |
+| Profit factor | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Sizing mode | N/A (Dual Momentum — monthly rebalance only) |
+| API status | BLOCKED — Day 167–173 (all hosts 403 connect_rejected) |
+
+### Closed Trades This Week
+None — API blocked; not a rebalance day.
+
+### Open Positions
+None — $100,000 cash.
+
+### Market Context (WebSearch fallback — Perplexity BLOCKED)
+- **S&P 500:** −3.4% week-to-date through Dec 10 (7,297.07 → 7,046.57); Dec 10 single-day −2.91%; Dec 11 partial close unknown
+- **FOMC:** 25bps hike confirmed Dec 9 → rates now 4.00–4.25%; next meeting Jan 27, 2027
+- **CPI Nov:** Released Dec 10 — headline flat, core +0.3% (non-inflationary; supports further rate pause after Jan)
+- **Sector leaders this week:** Consumer Staples (least bad: −1.62%), Energy (−1.64%), Communication Services (−1.63%)
+- **Sector laggards this week:** Technology (−4.15%), Materials (−3.92%), Industrials (−3.63%)
+- **YTD leaders:** Energy (XLE) +39.75%, S&P 500 +6.40% (as of Dec 4); Communication Services worst −5.73% YTD
+- **Key earnings this week:** Adobe, Broadcom (Dec 9 after close), Costco (Dec 10 after close) — results not confirmed via live API
+- **IWM signal for Dec 31 rebalance:** Maintained — 12M return +16–33%, dominant vs SPY/QQQ/TLT/GLD/SHY
+
+### What Worked
+- Cash preservation outperformed S&P by ~+3.4% during market downturn (forced advantage of blockage)
+- Routine execution consistent — all 5 days logged with full market context via WebSearch fallback
+- Signal analysis maintained — IWM Dec 31 target confirmed across multiple data points
+- CPI Nov non-inflationary print supports eventual rate pause (positive for small caps)
+- WebSearch fallback operational for all 5 days despite Perplexity blockage
+
+### What Didn't Work
+- APIs still blocked (Day 167–173, 15+ consecutive missed rebalances since Jun 22, 2026)
+- Dec 31 rebalance remains unreachable unless egress policy updated — 13 trading days remain
+- Tech sector continued sharp correction (−4.15% Dec 10 alone) — QQQ signal lost further ground vs IWM
+- No live Alpaca data to verify portfolio equity, positions, or orders
+- Market deepened sell-off this week (FOMC tightening shock, AI sector drag) — meaningful volatility missed
+
+### Key Lessons
+1. Dec 31 rebalance is 13 trading days away — this is the **final critical window** to unblock APIs
+2. Consumer Staples and Energy showed resilience during broad market selloff — potential defensive hedge plays if/when active trading resumes
+3. FOMC at 4.00–4.25% represents meaningful tightening — small caps (IWM) rate-sensitive but still dominant 12M momentum signal
+4. Broadcom + Adobe Dec 9 earnings likely key for tech sector direction heading into year-end
+5. Market entering year-end repositioning phase — expect elevated volatility through Dec 31
+
+### Sector Observations
+- **Technology/AI:** Brutal Dec 10 (−4.15%) confirms AI-sector-led sell-off continues; QQQ weakening vs IWM
+- **Energy:** Top YTD performer (+39.75%) and relative strength this week — OPEC+ dynamics, oil price holding
+- **Consumer Staples:** Defensive leader; outperformed all sectors during down week
+- **Small Caps (IWM):** Maintained #1 Dual Momentum signal; Dec 31 rebalance target unchanged
+- **Industrials:** Reversed from prior week's leader (+3.09%) to laggard (−3.63%) — rate sensitivity showing
+
+### Adjustments for Next Week
+No strategy changes. Only action item: **unblock APIs before Dec 31.**
+
+**Next week (Dec 14–18) key events:**
+- Mon Dec 14: Oracle (ORCL) earnings after close; Treasury Bill Auctions
+- Tue Dec 16: Retail Sales; Flash S&P Global Manufacturing PMI (9:45 AM ET)
+- Thu Dec 17: Micron (MU), Nike (NKE), Accenture (ACN), Cintas (CTAS) earnings
+- Fri Dec 18: Darden (DRI) earnings; possible quadruple witching expiration (options/futures)
+- Overall: Light macro week — earnings and year-end dynamics dominate; watch MU for semis direction (IWM signal implication)
+
+### Overall Grade: **F** (33rd Consecutive Incomplete Week — APIs Still Blocked)
+Rationale: Week 33 is structurally identical to Weeks 1–32. All routines ran, state fully documented, signal analysis thorough. Zero trades in 33 weeks. 15+ consecutive missed rebalances. Cash "outperformed" S&P by +3.4% this week — but only by accident of blockage, not strategy execution. The mandatory Dec 31 rebalance has 13 trading days remaining and is the last chance before year-end. Grade remains F until the first real trade is placed and the Dec 31 rebalance either executes or is confirmed impossible.
+
+**🚨 CRITICAL: Dec 31 rebalance — 13 trading days. Whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` NOW.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
