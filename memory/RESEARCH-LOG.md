@@ -5,6 +5,59 @@ Format: prepend new entries at the top (most recent first)
 
 ---
 
+## 2026-12-11 — Pre-Market Research (Friday, Day 172 of API Blockage, NOT a rebalance day) — WEEK 33
+
+**Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (172 days). Portfolio unchanged at $100,000 since inception.
+
+**APIs tested:**
+- Alpaca: BLOCKED (curl exit 56, 403 connect_rejected via egress proxy)
+- Perplexity: BLOCKED (403, fallback to WebSearch)
+- Telegram: BLOCKED (403, fallback to DAILY-SUMMARY.md)
+
+**Market context (WebSearch fallback — Perplexity BLOCKED):**
+- **VIX (last confirmed Dec 2 close):** ~18.0 → **MODERATE range (15–25)**. VIX spiked to 36 on Nov 20, eased back to ~18 by Dec 2 close. Post-FOMC (Dec 9 rate hike +25bps to 4.00–4.25%) may have eased VIX further. Exact Dec 11 reading unavailable.
+- **S&P 500:** Last confirmed ~7,335–7,406 range (early Dec 2026 close). No Dec 11 premarket data available.
+- **IWM (Russell 2000):** Price est. ~$282–$299 (undated snapshots — most likely current range). 12M performance: +16.15% (Nov 10, 2026 estimate) to +33.1% (Aug 2026 Trefis data). IWM consistently leads all momentum universe assets.
+- **Economic calendar today (Dec 11):** No major releases confirmed. FOMC was Dec 9, CPI was Dec 10. Friday likely light on data.
+- **Macro context:** FOMC confirmed 25bps hike to 4.00–4.25% on Dec 9; existing home sales Nov 2026 fell 6.2% to 3.49M annualized (below 3.65M est.); tech sector under continued pressure (AI sector uncertainty); small caps (IWM) maintaining relative strength vs tech.
+- **Sectors this week:** Small caps outperforming; tech/AI underperforming.
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in single asset, monthly rebalance only. No VIX-based sizing.
+
+**Rebalance status (confirmed via `python3 scripts/is_rebalance_day.py`):**
+- Today: NOT a rebalance day
+- Next rebalance: December 31, 2026 (13 trading days)
+
+**Signal estimate for Dec 31 rebalance (maintained):**
+| Asset | 12M Return Est. | Rank |
+|-------|----------------|------|
+| IWM   | +16–33% (range of estimates) | #1 |
+| SPY   | +11–20% (est.) | #2 |
+| QQQ   | +5–9% (est., weakened by tech drag) | #3 |
+| TLT   | negative       | #4 |
+| GLD   | neutral-slight | #5 |
+| SHY   | ~5% (cash)     | #6 |
+Absolute filter: SPY 12M return positive → PASS → rank applies
+**Est. signal: IWM** (maintained; IWM leads all assets across all data points found; small caps holding relative strength leadership into December)
+
+**Trade ideas (for Dec 31 rebalance only — no intraday opportunities):**
+1. **IWM** — est. #1 momentum; entry at Dec 31 open (qty = floor($100,000 / ask)); 100% equity; no stop (strategy rule)
+2. No alternatives — Dual Momentum is single-asset 100% allocation
+
+**Risk factors:**
+1. Rate hike environment (4.00–4.25%) pressuring rate-sensitive small caps; could erode IWM 12M return edge before Dec 31
+2. Existing home sales miss (-6.2%) signals broader economic softening — potential recession risk
+3. API blockage Day 172 — CRITICAL: Dec 31 rebalance STILL unreachable without policy fix
+4. VIX may be drifting back up from 18 post-FOMC; needs monitoring
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders. No exceptions.
+
+**🚨 CRITICAL (Day 172 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (13 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+
+---
+
 ## 2026-12-10 — Pre-Market Research (Thursday, Day 170 of API Blockage, NOT a rebalance day) — WEEK 33
 
 **Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (170 days). Portfolio unchanged at $100,000 since inception.
