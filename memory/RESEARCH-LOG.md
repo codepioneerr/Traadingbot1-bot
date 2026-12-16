@@ -5,6 +5,56 @@ Format: prepend new entries at the top (most recent first)
 
 ---
 
+## 2026-12-16 — Pre-Market Research (Wednesday, Day 177 of API Blockage, NOT a rebalance day) — WEEK 34
+
+**Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (177 days). Portfolio unchanged at $100,000 since inception.
+
+**APIs tested:**
+- Alpaca: BLOCKED (curl exit 56, 403 connect_rejected via egress proxy)
+- Perplexity: BLOCKED (exit 56, 403 connect_rejected — fallback to WebSearch)
+- Telegram: BLOCKED (403, fallback to DAILY-SUMMARY.md)
+
+**Market context (WebSearch fallback — Perplexity BLOCKED):**
+- **VIX (est.):** ~18–22 (MODERATE range 15–25); peaked ~36 on Nov 20; eased post-FOMC Dec 9; Dec 3 close ~18; current estimate ~18–22
+- **S&P 500 (last confirmed):** ~7,047 (Dec 10 close, −2.9% that day); market in continued post-FOMC digestion + end-of-year repositioning weakness
+- **IWM / Russell 2000:** ~$260–265 (est. Dec 16); Dec 11 NAV $263.50 (YTD +8.01%); Dec 8 close $270.49; 52-week range $239.63–$304.98; down ~4% past week
+- **FOMC:** +25bps hike confirmed Dec 9 (rates now 4.00–4.25%); next meeting Jan 27, 2027
+- **Economic releases (Dec 16, Wednesday):** No major scheduled releases confirmed; post-FOMC digestion week
+- **IWM 12M return estimate:** +8–13% → still leads SPY +4–7% and QQQ +5–10%
+- **Absolute filter:** SPY 12M return positive → PASS → signal applies
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in single asset, monthly rebalance only. No VIX-based sizing.
+
+**Rebalance status (confirmed via `python3 scripts/is_rebalance_day.py`):**
+- Today: NOT a rebalance day
+- Next rebalance: December 31, 2026 (10 trading days)
+
+**Signal estimate for Dec 31 rebalance:**
+| Asset | 12M Return Est. | Rank |
+|-------|----------------|------|
+| IWM   | +8–13%         | #1   |
+| QQQ   | +5–10%         | #2   |
+| SPY   | +4–7%          | #3   |
+| TLT   | negative/flat  | #4   |
+| GLD   | neutral        | #5   |
+| SHY   | ~5% (cash)     | #6   |
+Absolute filter: SPY 12M positive → PASS → rank applies
+**Est. signal: IWM** (maintained; small caps outperform YTD despite recent weakness)
+
+**Risk factors:**
+1. Post-FOMC rate hike (4.00–4.25%) pressuring rate-sensitive small caps (IWM); signal may shift closer to Dec 31
+2. Market in continued end-of-year repositioning — tech drag (AI sector) spilling into broader indices
+3. IWM down ~4% past week — 12M return lead over SPY narrowing (still positive absolute filter)
+4. API blockage now Day 177 — CRITICAL: Dec 31 rebalance still unreachable without policy fix
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders. No exceptions.
+
+**🚨 CRITICAL (Day 177 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (10 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+
+---
+
 ## 2026-12-14 — Pre-Market Research (Monday, Day 174 of API Blockage, NOT a rebalance day) — WEEK 34
 
 **Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API has been blocked since June 22, 2026 (174 days). Portfolio unchanged at $100,000 since inception.
