@@ -7944,3 +7944,54 @@ Absolute filter: SPY 12M return positive → PASS → rank applies
 
 **🚨 CRITICAL (Day 167 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (17 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
 Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## 2026-12-17 — Pre-Market Research (Thursday, Day 179 of API Blockage, NOT a rebalance day) — WEEK 35
+
+**Account snapshot:** $100,000 cash (last known — API BLOCKED: `paper-api.alpaca.markets:443` exit 56, 403 connect_rejected). No open positions. No open orders. API blocked since June 22, 2026 (179 days). Portfolio unchanged at $100,000 since inception.
+
+**APIs tested:**
+- Alpaca: BLOCKED (curl exit 56, 403 connect_rejected via egress proxy)
+- Perplexity: BLOCKED (403, fallback to WebSearch)
+- Telegram: BLOCKED (403, fallback to DAILY-SUMMARY.md)
+
+**Market context (WebSearch fallback — Perplexity BLOCKED):**
+- **VIX (Dec 16 close):** 23.77 (down 6.42% from 25.40 on Dec 15; peaked ~40 on Nov 20) → **MODERATE range (15–25)**
+- **S&P 500 (Dec 16 close):** 6,974.08 (+1.17% rebound; Nasdaq +1.48%, Dow +0.43%); chipmakers led (NVDA, MU)
+- **S&P 500 futures (Dec 17 premarket):** +0.98% (Trump AI accord expansion news lifting futures)
+- **IWM price (est.):** $285–298 range (last confirmed $277.54 on 11/13/2026; 52-wk range $229.10–$304.98)
+- **Week of Dec 7–11:** S&P 500 −3.16% (closed 7,066); Tech −6.60% worst sector; Russell 2000 −4.57%
+- **Dec 16 rebound:** Broad tech bounce; US-China trade hopes + chipmaker strength
+- **Economic events Dec 17:** BLS release at 8:30 AM ET (jobless claims/PPI est.); ECB rate decision
+- **FOMC:** Already met Dec 8–9, hiked +25bps to 4.00–4.25%; next meeting TBD 2027
+- **Market narrative:** Violent December selloff (worst start since 2018; ~$4T lost) → tech rebound Dec 16; Trump AI accord expansion = fresh catalyst
+
+**Sizing mode:** N/A — Dual Momentum = 100% equity in single asset, monthly rebalance only. No VIX sizing applies.
+
+**Rebalance status (confirmed via `python3 scripts/is_rebalance_day.py`):**
+- Today: NOT a rebalance day
+- Next rebalance: December 31, 2026 (9 trading days)
+
+**Signal estimate for Dec 31 rebalance (maintained):**
+| Asset | 12M Return Est. | Rank |
+|-------|----------------|------|
+| IWM   | +8–13% (est.) | #1 |
+| SPY   | +7.1% (Trefis, Dec 9) | #2 |
+| QQQ   | +5–10% (weakened by Nov–Dec tech drag) | #3 |
+| TLT   | −4.2% (Dec 9 close) | #5 |
+| SHY   | ~5% (cash rate) | — |
+Absolute filter: SPY 12M return positive (+7.1%) → PASS → rank applies
+**Est. signal: IWM** (maintained)
+
+**Risk factors:**
+1. VIX ~24 still elevated — MODERATE reading; December volatility not yet resolved
+2. FOMC +25bps Dec 9 (4.00–4.25%) — rate-sensitive small caps (IWM) under pressure
+3. Tech selloff Dec 7–11 (−6.6%) may drag IWM rankings by Dec 31 if not reversed
+4. GLD potentially challenging for #1 rank — 2026 YTD returns reportedly strong (est. +30–60%, unverified)
+5. API blockage now Day 179 — CRITICAL: Dec 31 rebalance still unreachable without policy fix
+
+**Decision: NO TRADE** — not a rebalance day. Strategy prohibits intra-month orders. No exceptions.
+
+**🚨 CRITICAL (Day 179 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (9 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
+Fix: https://code.claude.com/docs/en/claude-code-on-the-web
