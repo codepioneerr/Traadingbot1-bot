@@ -2550,3 +2550,26 @@ No strategy changes. Only action item: **unblock APIs before Dec 31.**
 Rationale: Week 33 is structurally identical to Weeks 1–32. All routines ran, state fully documented, signal analysis thorough. Zero trades in 33 weeks. 15+ consecutive missed rebalances. Cash "outperformed" S&P by +3.4% this week — but only by accident of blockage, not strategy execution. The mandatory Dec 31 rebalance has 13 trading days remaining and is the last chance before year-end. Grade remains F until the first real trade is placed and the Dec 31 rebalance either executes or is confirmed impossible.
 
 **🚨 CRITICAL: Dec 31 rebalance — 13 trading days. Whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` NOW.** Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+---
+
+## Week 35 — ending 2026-12-18 (Friday)
+
+| Metric | Value |
+|---|---|
+| Portfolio | $100,000 (cash, unchanged) |
+| Week return | 0.00% |
+| Phase return | 0.00% |
+| S&P 500 | not fetched (Perplexity blocked) |
+| Trades | 0 (W:0 / L:0 / open:0) |
+
+**Closed trades:** none. **Open positions:** none.
+
+**What worked:** routines ran and state was persisted; Dec 31 signal (IWM) tracked.
+**What didn't:** Alpaca, Telegram and Perplexity hosts all blocked by egress policy; zero trades; Perplexity weekly research not possible.
+
+**Lessons:** Only action item is network whitelisting before the Dec 31 rebalance (8 trading days). No strategy changes.
+
+### Overall Grade: **F** (API blockage continues, no trades)
+
+**🚨 CRITICAL: Whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` before Dec 31.**
