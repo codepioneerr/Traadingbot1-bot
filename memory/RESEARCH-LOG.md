@@ -7995,3 +7995,6 @@ Absolute filter: SPY 12M return positive (+7.1%) → PASS → rank applies
 
 **🚨 CRITICAL (Day 179 of blockage, 15+ consecutive missed rebalances):** Next mandatory rebalance December 31, 2026 (9 trading days). MUST whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` in environment egress policy BEFORE Dec 31.
 Fix: https://code.claude.com/docs/en/claude-code-on-the-web
+
+## 2026-12-18 — Morning (Friday, Day 181 of API Blockage, Week 35)
+Alpaca (paper-api) still 403 connect_rejected; account state unavailable (last known $100,000 cash, no positions). Not a rebalance day; next rebalance Dec 31, 2026. Decision: NO TRADE. Action needed: allow paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai in the environment network policy before Dec 31.
