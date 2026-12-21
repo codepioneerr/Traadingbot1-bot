@@ -7998,3 +7998,6 @@ Fix: https://code.claude.com/docs/en/claude-code-on-the-web
 
 ## 2026-12-18 — Morning (Friday, Day 181 of API Blockage, Week 35)
 Alpaca (paper-api) still 403 connect_rejected; account state unavailable (last known $100,000 cash, no positions). Not a rebalance day; next rebalance Dec 31, 2026. Decision: NO TRADE. Action needed: allow paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai in the environment network policy before Dec 31.
+
+## 2026-12-21 — Morning (Monday, Week 36)
+Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Not a rebalance day (7 trading days to Dec 31). Decision: NO TRADE. Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai before Dec 31.
