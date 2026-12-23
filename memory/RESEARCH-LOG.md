@@ -8004,3 +8004,6 @@ Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailabl
 
 ## 2026-12-22 — Morning (Tuesday, Week 36)
 Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Not a rebalance day (6 trading days to Dec 31). Decision: NO TRADE. Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai before Dec 31.
+
+## 2026-12-23 — Morning (Wednesday, Week 36)
+Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Not a rebalance day (5 trading days to Dec 31). Decision: NO TRADE. Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai before Dec 31.
