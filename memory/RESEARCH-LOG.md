@@ -8018,3 +8018,6 @@ All four hosts (Alpaca, Alpaca data, Telegram, Perplexity) blocked by egress pro
 
 ## 2026-12-28 — Morning (Monday, Week 36)
 Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Not a rebalance day (3 trading days to Dec 31). Decision: NO TRADE. Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai before Dec 31.
+
+## 2026-12-29 — Morning (Tuesday, Week 37)
+Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Not a rebalance day (2 trading days to Dec 31). Decision: NO TRADE. Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai before Dec 31.
