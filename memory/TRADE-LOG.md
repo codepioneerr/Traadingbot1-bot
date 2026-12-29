@@ -4477,3 +4477,17 @@ Market context (WebSearch — Dec 4, 2026): S&P 500 (Dec 3 close) 7,405.98 (+0.0
 | — | — | — | — | — | — | — | — |
 
 **Notes:** EOD routine ran 2026-12-28 (Monday). `paper-api.alpaca.markets:443` still blocked (curl exit 56, 403 connect_rejected). No positions, no trades. Next rebalance Dec 31, 2026 (3 trading days), signal IWM. **🚨 Whitelist `paper-api.alpaca.markets`, `data.alpaca.markets`, `api.telegram.org`, `api.perplexity.ai` in the environment network policy BEFORE Dec 31.**
+
+
+---
+
+## 2026-12-29 — EOD Snapshot (Tuesday, Day 188 of API Blockage, Week 37)
+
+**Portfolio:** $100,000.00 (last known — API BLOCKED) | **Cash:** $100,000.00 (100%) | **Day P&L:** $0.00 (0.00%) | **Phase P&L:** $0.00 (0.00%)
+**Sizing mode today:** N/A (Dual Momentum — monthly rebalance only) | **Weekly trades:** 0/5
+
+| Ticker | Type | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|------|--------|-------|-------|---------|----------------|------|
+| — | — | — | — | — | — | — | — |
+
+**Notes:** EOD routine ran 2026-12-29 (Tuesday). `paper-api.alpaca.markets:443` still blocked (curl exit 56, 403 connect_rejected). No positions, no trades. Next rebalance Dec 31, 2026 (2 trading days), signal IWM. **🚨 Whitelist `paper-api.alpaca.markets`, `data.alpaca.markets`, `api.telegram.org`, `api.perplexity.ai` in the environment network policy BEFORE Dec 31.**
