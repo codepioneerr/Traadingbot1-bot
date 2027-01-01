@@ -2597,3 +2597,10 @@ Rationale: Week 33 is structurally identical to Weeks 1–32. All routines ran, 
 ### Overall Grade: **F** (API blockage continues, no trades)
 
 **🚨 CRITICAL: Whitelist `paper-api.alpaca.markets:443`, `data.alpaca.markets:443`, `api.telegram.org:443`, `api.perplexity.ai:443` before Dec 31.**
+
+
+---
+
+## Week ending 2027-01-01 (Week 37)
+
+No data: Alpaca/Perplexity blocked by network policy (403). No trades, no positions, cash 100%. S&P comparison unavailable. Dec 31 monthly rebalance (IWM signal) missed. **Grade: N/A (incomplete — infrastructure blocked).** Action: whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai.
