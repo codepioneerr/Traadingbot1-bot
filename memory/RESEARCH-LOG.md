@@ -8027,3 +8027,6 @@ Alpaca, Telegram, Perplexity still 403 (egress policy). Account state unavailabl
 
 ## 2026-12-31 — Morning (Thursday, Week 37) — REBALANCE DAY
 Alpaca (paper-api), Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Dec 31 monthly rebalance (signal IWM) could NOT be executed — no API access; not routed around. Decision: NO TRADE (blocked). Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai.
+
+## 2027-01-01 — Morning (Friday, NYSE CLOSED — New Year's Day)
+Alpaca (paper-api), Telegram, Perplexity still 403 (egress policy). Account state unavailable (last known $100k cash, no positions). Market closed for holiday; Dec 31 rebalance remained missed. Decision: NO TRADE. Whitelist paper-api.alpaca.markets, data.alpaca.markets, api.telegram.org, api.perplexity.ai.
